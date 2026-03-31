@@ -20,6 +20,8 @@ CryoTunes Player brings the nostalgia of 90s-era music software to your iPhone. 
 - **Album Art & Track Info**: Song title, artist, and artwork display
 - **Decade Picker**: Three-level navigation — Category, Decade, Year
 - **Genre Stations**: Big Band, Jazz Age, Ragtime, and more
+- **My Music**: Browse and play your Apple Music playlists, albums, and artists
+- **Shuffle & Repeat**: Shuffle, Repeat All, and Repeat One playback controls
 - **MusicKit Powered**: Streams directly from Apple Music
 
 ### Quick Links
