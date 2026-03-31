@@ -2,7 +2,7 @@
 
 ![CryoTunes Player](cryotunes-icon.png)
 
-**Version 1.0** | iPhone Retro Music Player
+**Version 2.2** | iPhone Retro Music Player
 
 A retro 90s music player with ice blue styling, custom backgrounds, and 80+ streaming stations.
 
@@ -30,7 +30,7 @@ CryoTunes Player brings the nostalgia of 90s-era music software to your iPhone. 
 
 ## Version Information
 
-**Current Version**: 1.0 (in development)
+**Current Version**: 2.2 (in review)
 **Platform**: iPhone
 **Minimum iOS Version**: iOS 18.0+
 **Language**: Swift 6 / SwiftUI
