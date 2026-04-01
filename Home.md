@@ -10,16 +10,21 @@ A retro 90s music player with ice blue styling, custom backgrounds, and 80+ stre
 
 <table>
 <tr>
-<td width="360">
+<td width="50%" valign="top">
 <img src="cryotunes-preview.gif" alt="CryoTunes Player Preview" width="340">
 <br><br>
 <a href="https://apps.apple.com/app/id6761222456"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store"></a>
 </td>
-<td valign="top">
+<td width="50%" valign="top">
 
 ### Overview
 
 CryoTunes Player brings the nostalgia of 90s-era music software to your iPhone. Inspired by Winamp, Napster, LimeWire, and the golden age of digital music, CryoTunes delivers a beautifully retro listening experience powered by Apple Music's modern streaming catalog.
+
+</td>
+</tr>
+<tr>
+<td colspan="2">
 
 ### Key Features
 
