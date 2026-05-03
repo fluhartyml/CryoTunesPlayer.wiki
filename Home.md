@@ -33,7 +33,7 @@ Identify real-world music playing nearby (through a speaker, in a coffee shop) w
 - **Sleep timer** — 30 min, 1 hour, 2 hour, 4 hour auto-stop
 - **AirPlay 2** — stream to any AirPlay speaker or TV
 - **Album art and track info** — song title, artist, and artwork display
-- **Decade picker** — three-level navigation through Billboard Charts (Apple's "Popular Hits"): Category → Decade → Year (1958–2025)
+- **Decade picker** — three-level navigation through Popular Hits: Category → Decade → Year (1958–2025)
 - **Genre stations** — Big Band, Jazz Age, Ragtime, and more
 - **My Music** — browse and play your Apple Music playlists, albums, and artists
 - **Shuffle and repeat** — Shuffle, Repeat All, Repeat One playback controls
