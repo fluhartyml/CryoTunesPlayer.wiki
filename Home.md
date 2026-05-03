@@ -39,7 +39,7 @@ Identify songs with Shazam. Keep track of Thumbs-up or thumbs-down. Set a sleep 
 - **Shuffle and repeat** — Shuffle, Repeat All, Repeat One playback controls
 - **Shazam** — identify real-world music playing nearby
 - **LCD ticker** — time, date, and local weather across the top
-- **Thumbs-up / thumbs-down** — thumbs-up adds to your station playlist; thumbs-down sends a "less like this" signal
+- **Thumbs-up / thumbs-down** — keep track of thumbs up or thumbs down
 - **MusicKit-powered** — streams directly from Apple Music
 
 ## How to use CryoTunes
@@ -52,8 +52,7 @@ Launch the app. On first run, iOS asks for Apple Music access — grant it. The 
 - **Skip forward / back** — arrow buttons either side of Play
 - **Shuffle** — tap to toggle; the icon highlights when on
 - **Repeat** — tap to cycle through Off → Repeat All → Repeat One
-- **Thumbs-up** — adds the current song to your station's playlist in Apple Music
-- **Thumbs-down** — sends "suggest less like this" to Apple Music's recommendation engine
+- **Thumbs-up / thumbs-down** — keep track of thumbs up or thumbs down
 - **Shazam** — identifies real-world music playing nearby (through a speaker, in a coffee shop)
 
 ### Station picker
