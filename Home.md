@@ -37,7 +37,7 @@ Identify songs with Shazam. Rate tracks thumbs-up or thumbs-down. Set a sleep ti
 - **Genre stations** — Big Band, Jazz Age, Ragtime, and more
 - **My Music** — browse and play your Apple Music playlists, albums, and artists
 - **Shuffle and repeat** — Shuffle, Repeat All, Repeat One playback controls
-- **Shazam** — identify songs via the microphone
+- **Shazam** — identify real-world music playing nearby
 - **LCD ticker** — time, date, and local weather across the top
 - **Thumbs-up / thumbs-down** — wired to Apple Music's personal ratings; thumbs-up adds to your station playlist, thumbs-down sends a "less like this" signal
 - **MusicKit-powered** — streams directly from Apple Music
@@ -54,7 +54,7 @@ Launch the app. On first run, iOS asks for Apple Music access — grant it. The 
 - **Repeat** — tap to cycle through Off → Repeat All → Repeat One
 - **Thumbs-up** — adds the current song to your station's playlist in Apple Music
 - **Thumbs-down** — sends "suggest less like this" to Apple Music's recommendation engine
-- **Shazam** — listens via microphone for ~10 seconds and identifies the playing song
+- **Shazam** — identifies real-world music playing nearby (through a speaker, in a coffee shop)
 
 ### Station picker
 
