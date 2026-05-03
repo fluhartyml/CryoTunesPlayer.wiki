@@ -20,13 +20,16 @@ CryoTunes Player brings the nostalgia of 90s-era music software to your iPhone. 
 
 ## About
 
-CryoTunes is a "fidget spinner" app — simple, focused, and satisfying. No social features, no playlists to manage, no accounts to create. Pick a station, pick a decade, and listen. The retro UI isn't just nostalgia — it's a deliberate rejection of modern app complexity.
+CryoTunes Player is a Flagship retro 90s-inspired music player — the Apple Music catalog in your pocket, dressed up with an ice blue LCD aesthetic. An active Apple Music subscription is required.
+
+Pick from over 80 curated stations across genres, nature sounds, focus, and ASMR white noise. Take a timewarp into the decade of your choosing through Billboard charts from 1958 to 2025. Browse your own Apple Music library — playlists, albums, artists.
+
+Identify songs with Shazam. Rate tracks thumbs-up or thumbs-down. Set a sleep timer, route audio to AirPlay 2 speakers, and share playlists via the iOS share sheet.
 
 ## Key features
 
 - **Retro 90s player UI** — ice blue motif inspired by the golden age of MP3 players
-- **80+ streaming stations** — Popular Hits by decade (1958–2025), genre stations, Apple Radio (Flagship / Genre / Mood / Artist), nature sounds, focus frequencies
-- **Custom backgrounds** — set your own background image, change it anytime
+- **80+ streaming stations** — Popular Hits by decade (1958–2025), genre stations, Apple Radio (Flagship / Genre / Mood / Artist), nature sounds, focus, ASMR
 - **Sleep timer** — 30 min, 1 hour, 2 hour, 4 hour auto-stop
 - **AirPlay 2** — stream to any AirPlay speaker or TV
 - **Album art and track info** — song title, artist, and artwork display
@@ -71,10 +74,6 @@ Settings → My Music. Browse your Apple Music playlists, albums, and artists. T
 
 Settings → AirPlay. The standard iOS AirPlay route picker appears. Pick a speaker or TV. Audio routes through. Disconnect the AirPlay device and audio routes back to the iPhone speaker.
 
-### Custom background
-
-Settings → Background Image. The PhotosPicker opens; pick any photo. Tap Save. The image becomes the app's background, persists across launches, and can be changed or removed at any time.
-
 ### Send feedback
 
 Settings → About → Send Feedback or Suggest a Station. The Mail composer pre-fills with a welcoming opener; describe what you want to see and send. The message lands in Michael's inbox.
@@ -92,7 +91,7 @@ If a station you tap doesn't play within 3 seconds, an alert offers to send a "t
 
 ## Privacy
 
-No ads. No tracking. CryoTunes stores nothing about you on a server. Custom background images are saved locally on your device. Dislikes (per-station "less like this" choices) are kept in iCloud Key-Value Store so they sync across your own devices when signed in to the same Apple ID; if iCloud is off, dislikes still work via local storage. See [fluharty.me/privacy](https://fluharty.me/privacy).
+No ads. No tracking. CryoTunes stores nothing about you on a server. Dislikes (per-station "less like this" choices) are kept in iCloud Key-Value Store so they sync across your own devices when signed in to the same Apple ID; if iCloud is off, dislikes still work via local storage. See [fluharty.me/privacy](https://fluharty.me/privacy).
 
 ## Send feedback
 
@@ -371,7 +370,6 @@ Per direct user request 2026-05-01: "thank you for using CryoTunes Player and he
 
 ### Pending
 
-- Custom background image (PhotosPicker) — z-order issue blocks ship
 - AirPlay 2 picker — partially in via `AirPlayButton`, needs polish
 - Now Playing info on lock screen
 - Graceful error messages (no subscription, no network) — currently silent
@@ -379,7 +377,7 @@ Per direct user request 2026-05-01: "thank you for using CryoTunes Player and he
 ### Future enhancements
 
 - Tally Matrix Clock leader/follower sync via CloudKit
-- iCloud sync for settings + background image across devices
+- iCloud sync for settings across devices
 - Dark/light automatic icon switching (iOS 18+)
 - Additional color themes beyond ice blue
 - Landscape mode
