@@ -22,7 +22,7 @@ CryoTunes Player brings the nostalgia of 90s-era music software to your iPhone. 
 
 CryoTunes Player is a Flagship retro 90s-inspired music player — the Apple Music catalog in your pocket, dressed up with an ice blue LCD aesthetic. An active Apple Music subscription is required.
 
-Pick from over 80 curated stations across genres, nature sounds, focus, and ASMR white noise. Take a timewarp into the decade of your choosing through Billboard charts from 1958 to 2025. Browse your own Apple Music library — playlists, albums, artists.
+Pick from over 80 curated stations across genres, nature sounds, focus, and ASMR white noise. Take a timewarp into the decade of your choosing through Billboard Charts (Apple's "Popular Hits") from 1958 to 2025. Browse your own Apple Music library — playlists, albums, artists.
 
 Identify songs with Shazam. Rate tracks thumbs-up or thumbs-down. Set a sleep timer, route audio to AirPlay 2 speakers, and share playlists via the iOS share sheet.
 
