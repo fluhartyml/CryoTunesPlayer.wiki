@@ -24,7 +24,7 @@ CryoTunes Player is a Flagship retro 90s-inspired music player — the Apple Mus
 
 Pick from over 80 curated stations across genres, nature sounds, focus, and ASMR white noise. Take a timewarp into the decade of your choosing through Billboard Charts (Apple's "Popular Hits") from 1958 to 2025. Browse your own Apple Music library — playlists, albums, artists.
 
-Identify songs with Shazam. Keep track of, rate tracks Thumbs-up or thumbs-down. Set a sleep timer, route audio to AirPlay 2 speakers, and share playlists via the iOS share sheet.
+Identify songs with Shazam. Keep track of Thumbs-up or thumbs-down. Set a sleep timer, route audio to AirPlay 2 speakers, and share playlists via the iOS share sheet.
 
 ## Key features
 
@@ -39,7 +39,7 @@ Identify songs with Shazam. Keep track of, rate tracks Thumbs-up or thumbs-down.
 - **Shuffle and repeat** — Shuffle, Repeat All, Repeat One playback controls
 - **Shazam** — identify real-world music playing nearby
 - **LCD ticker** — time, date, and local weather across the top
-- **Thumbs-up / thumbs-down** — wired to Apple Music's personal ratings; thumbs-up adds to your station playlist, thumbs-down sends a "less like this" signal
+- **Thumbs-up / thumbs-down** — thumbs-up adds to your station playlist; thumbs-down sends a "less like this" signal
 - **MusicKit-powered** — streams directly from Apple Music
 
 ## How to use CryoTunes
