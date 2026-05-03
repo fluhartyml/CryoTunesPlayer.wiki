@@ -29,7 +29,7 @@ Identify real-world music playing nearby (through a speaker, in a coffee shop) w
 ## Key features
 
 - **Retro 90s player UI** — ice blue motif inspired by the golden age of MP3 players
-- **80+ streaming stations** — Popular Hits by decade (1958–2025), genre stations, Apple Radio (Flagship / Genre / Mood / Artist), nature sounds, focus, ASMR
+- **80+ streaming stations** — Popular Hits, genre stations, Apple Radio (Flagship / Genre / Mood / Artist), nature sounds, focus, ASMR
 - **Sleep timer** — 30 min, 1 hour, 2 hour, 4 hour auto-stop
 - **AirPlay 2** — stream to any AirPlay speaker or TV
 - **Album art and track info** — song title, artist, and artwork display
