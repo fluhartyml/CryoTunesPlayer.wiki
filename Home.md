@@ -4,15 +4,16 @@
 
 <h1 align="center">CryoTunes Player</h1>
 
-<p align="center"><em>iPhone retro music player &mdash; ice blue motif, 80+ streaming stations, MusicKit-powered.</em></p>
+<p align="center"><em>A modern Apple Music player made for iPhone Duo, iPhone, and iPad.</em></p>
 
 <p align="center">
   <a href="https://apps.apple.com/app/id6761222456"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store"></a>
 </p>
 
+<!-- preview gif shows an older version -->
 <p align="center"><img src="cryotunes-preview.gif" alt="CryoTunes Player Preview" width="340"></p>
 
-CryoTunes Player brings the nostalgia of 90s-era music software to your iPhone. Inspired by Winamp, Napster, LimeWire, and the golden age of digital music, CryoTunes delivers a beautifully retro listening experience powered by Apple Music's modern streaming catalog.
+CryoTunes Player is a modern Apple Music player made for iPhone Duo, iPhone, and iPad. Album art fills your screen, and your player and stations sit on cards in front of it. Search the entire Apple Music catalog, play your own library, or pick a curated station by mood, decade, or sound.
 
 ---
 
@@ -20,81 +21,173 @@ CryoTunes Player brings the nostalgia of 90s-era music software to your iPhone. 
 
 ## About
 
-CryoTunes Player is a Flagship retro 90s-inspired music player — the Apple Music catalog in your pocket, dressed up with an ice blue LCD aesthetic. An active Apple Music subscription is required.
+CryoTunes Player plays Apple Music. The cover of the song that's playing fills the screen. Your controls sit on a glass card in front of it. On a wide screen, such as an iPad or an open iPhone Duo, your stations sit on a second card.
 
-Pick from over 80 curated stations across genres, nature sounds, focus, and ASMR white noise. Take a timewarp into the decade of your choosing through Billboard Charts (Apple's "Popular Hits") from 1958 to 2025. Browse your own Apple Music library — playlists, albums, artists.
+You get more than 130 stations in five groups: Music, Apple Radio, Popular Hits, Sound Machine, and Focus. Popular Hits has a channel for every year from 1958 to 2026. You can also search the whole Apple Music catalog and play your own playlists and albums.
 
-Identify real-world music playing nearby (through a speaker, in a coffee shop) with Shazam. Keep track of Thumbs-up or thumbs-down. Set a sleep timer, route audio to AirPlay 2 speakers, and share playlists via the iOS share sheet.
+You need an Apple Music subscription to play full songs. The app is free and needs iOS 27 or later.
 
 ## Key features
 
-- **Retro 90s player UI** — ice blue motif inspired by the golden age of MP3 players
-- **80+ streaming stations** — Popular Hits, genre stations, Apple Radio (Flagship / Genre / Mood / Artist), nature sounds, focus, ASMR
-- **Sleep timer** — 30 min, 1 hour, 2 hour, 4 hour auto-stop
-- **AirPlay 2** — stream to any AirPlay speaker or TV
-- **Album art and track info** — song title, artist, and artwork display
-- **Decade picker** — three-level navigation through Popular Hits: Category → Decade → Year (1958–2025)
-- **Genre stations** — Big Band, Jazz Age, Ragtime, and more
-- **My Music** — browse and play your Apple Music playlists, albums, and artists
-- **Shuffle and repeat** — Shuffle, Repeat All, Repeat One playback controls
-- **Shazam** — identify real-world music playing nearby
-- **LCD ticker** — time, date, and local weather across the top
-- **Thumbs-up / thumbs-down** — keep track of thumbs up or thumbs down
-- **MusicKit-powered** — streams directly from Apple Music
+- **Full-screen album art.** The cover of the song that's playing fills the screen behind your controls.
+- **Card position.** On iPhone Duo and iPad, choose which corner holds the player and which holds the stations.
+- **Search Apple Music.** Find any song in the Apple Music catalog and play it.
+- **My Music.** Browse your own playlists, albums, and artists.
+- **Stations.** Music, Apple Radio, Popular Hits (Top 100: USA and every year from 1958 to 2026), Sound Machine (nature sounds and ASMR), and Focus.
+- **Shazam.** Name the song playing around you.
+- **Sleep timer.** Stop the music after 30 minutes, 1 hour, 2 hours, or 4 hours.
+- **Smart dislike.** Skip a song and you won't hear it on that station again until you reset it.
+- **Save favorites.** Like a song to save it to your Apple Music library and to a playlist for that station.
+- **Share.** Send the song that's playing to a friend.
+- **AirPlay.** Play to your speakers and Apple TV.
+- **Siri and Shortcuts.** Play a station, pause, skip, stop, or set the sleep timer without opening the app.
+- **VoiceOver.** Every control has a spoken name.
 
 ## How to use CryoTunes
 
-Launch the app. On first run, iOS asks for Apple Music access — grant it. The retro player loads. The LCD ticker across the top shows time, date, and local weather. Tap the **station name** in the center to open the station picker. Pick a decade or station and music starts playing.
+Open the app. The first time you play something, iOS asks for access to Apple Music. Allow it.
+
+CryoTunes remembers your last station. It doesn't start playing on its own. Tap **Play** to start it again, or pick a new station.
+
+### The screen
+
+- **Album art** fills the screen. When nothing is playing, you see the CryoTunes icon art instead.
+- **The player card** holds the track name and artist, a progress bar, the playback buttons, and the sleep timer.
+- **The Stations card** shows what's playing and the station list. It appears when the screen is wide enough, such as on an iPad or an open iPhone Duo. On a narrower screen, open **Settings** and use **Stations** there.
+- **Shazam** and **Settings** (the gear) sit near the top right corner. On iPhone Duo they sit next to or under the clock and status icons.
 
 ### Playback controls
 
-- **Play / Pause** — center button on the transport bar
-- **Skip forward / back** — arrow buttons either side of Play
-- **Shuffle** — tap to toggle; the icon highlights when on
-- **Repeat** — tap to cycle through Off → Repeat All → Repeat One
-- **Thumbs-up / thumbs-down** — keep track of thumbs up or thumbs down
-- **Shazam** — identifies real-world music playing nearby (through a speaker, in a coffee shop)
+These are on the player card.
 
-### Station picker
+- **Previous** goes back a track.
+- **Play** / **Pause** starts and pauses playback.
+- **Next** skips to the next track.
+- **Stop** stops playback and clears the album art and track name.
+- **Shuffle** turns shuffle on or off. The button lights up when it's on.
+- **All** turns Repeat All on or off.
+- **One** turns Repeat One on or off.
+- **Like** saves the song to your Apple Music library and marks it as a favorite in Apple Music. If a station is playing, it also adds the song to a playlist named for the station (for example, "Jazz - CryoTunes").
+- **Skip** dislikes the song on this station and moves to the next one. CryoTunes skips that song on that station from then on. It also tells Apple Music you dislike the song.
+- **Share** opens the share sheet with an Apple Music link to the song.
 
-The picker is divided into Apple Radio (sub-bucketed by Flagship / Genre / Mood / Artist / Personal), Popular Hits by decade (1958–2025), Genre stations (Big Band, Jazz Age, Ragtime, etc.), Nature, Focus Frequencies, and ASMR. Tap a station to start it.
+Sound Machine and Focus stations always repeat, so the sound keeps going.
 
-Three stations (Bossa Lounge Radio, My Personal Station, Tibetan Singing Bowls) are intentionally hidden because Apple Music's third-party API doesn't reliably play them. The catalog entry stays in the shared CryoKit data, but the picker doesn't show them.
+### Stations
 
-### Sleep timer
+Tap a group to open it, then tap a station. A check mark shows the station that's playing.
 
-Open Settings (gear icon) → Sleep Timer. Pick 30 min, 1 hour, 2 hour, 4 hour, or Off. The timer counts down on screen; playback stops when it hits zero. If the app launches with an expired timer from a previous session, it resets to Off automatically.
+- **Music**: Ambient, Chill, Jazz, Country, Electronic, New in Pop, Rock Station, R&B Now, Hits in Spatial Audio, Big Band & Swing, Early Jazz & Swing, Jazz Age, and Ragtime & Classics.
+- **Apple Radio**: split into **Flagship**, **Genre**, **Mood**, **Artist**, and **Personal**.
+- **Popular Hits**: **Top 100: USA**, then the decades **1950s** through **2020s**. Open a decade to pick a year.
+- **Sound Machine**: rain, forest, brook, thunderstorm, ocean, waterfall, Tibetan chanting, and singing bowls. Open **ASMR** inside it for Oscillating Fan, Vacuum Cleaner, Washing Machine, and Hair Dryer.
+- **Focus**: Pure Focus, Focus Frequency, and three 432 Hz tracks.
+- **My Music**: your own library. See below.
+
+A year channel plays only a playlist for that exact year. If Apple Music has none, the station says "No [year] playlist on Apple Music right now" instead of playing the wrong year.
 
 ### My Music
 
-Settings → My Music. Browse your Apple Music playlists, albums, and artists. Tap any playlist to reveal its tracks. Tap any track to start playing from there, or tap Play All.
+Tap **My Music** at the bottom of the station list. On the Stations card, My Music fills the whole card. Tap **Back** to return to the stations.
+
+- **Search Apple Music** opens Apple's music picker for the whole catalog. Tap + to add a song, then ✓ to play. Tapping the title only plays a preview.
+- **Playlists** lists your playlists with a song count. Tap a playlist to see its songs. Tap **Play All** or tap a song to start there.
+- **Albums** lists your albums. Tap one to play it.
+- **Artists** lists the artists in your library.
+
+### Sleep timer
+
+Tap **30m**, **1h**, **2h**, or **4h** on the player card. The button you pick stays lit. When the time runs out, the music stops and the timer goes back to **Off**. Tap **Off** to cancel the timer.
+
+You can also set it in **Settings** → **Sleep Timer**.
+
+### Shazam
+
+Tap **Shazam**. CryoTunes listens for up to 12 seconds. Tap it again to stop early. When Shazam finds the song, CryoTunes adds it to your library and to a playlist named "Shazamed Songs," then opens the album. If it can't find a match, you see "No Match Found."
+
+### Album menu
+
+Touch and hold the album art to see more options:
+
+- **Open Album** shows the album's songs. Tap **Play**, **Add to Library**, or any song.
+- **Add Album to Library**
+- **Play This Album**
+- **Open in iTunes Store**
+- **Share Song**
 
 ### AirPlay
 
-Settings → AirPlay. The standard iOS AirPlay route picker appears. Pick a speaker or TV. Audio routes through. Disconnect the AirPlay device and audio routes back to the iPhone speaker.
+Open **Settings** → **AirPlay** and tap the AirPlay button. Pick a speaker or TV.
 
-### Send feedback
+### Feedback and station reports
 
-Settings → About → Send Feedback or Suggest a Station. The Mail composer pre-fills with a welcoming opener; describe what you want to see and send. The message lands in Michael's inbox.
+Open **Settings** → **About**. Tap **Suggest a Station** or **Send Feedback**. Pick **Bug Report**, **Feature Request**, or **Station Suggestion**, write your message, and tap **Send**. Mail opens with your message ready to go.
 
-If a station you tap doesn't play within 3 seconds, an alert offers to send a "this station broke" report (with diagnostic info). Tap "Send Report" and Mail composes the email for you. This only fires when network is reachable, Apple Music is authorized, Mail.app has an account, and you haven't already reported a station this session.
+If you tap a station and it isn't playing 3 seconds later, you may see "Couldn't load this station." Tap **Send Report** to email a report, or **Not Now** to skip it. The alert shows only when you're online, Apple Music access is allowed, Mail has an account, and you haven't already reported that station since you opened the app.
+
+## Card position
+
+On iPhone Duo and iPad, you choose where each card goes.
+
+1. Open **Settings**.
+2. Find **Card Position**.
+3. Under **Player card** and **Stations card**, tap **Top left**, **Top right**, **Bottom left**, or **Bottom right**.
+
+The buttons are laid out like your screen. If you pick the spot the other card is in, the two cards swap. Your choice stays after you close the app.
+
+The player starts at **Bottom right** and the stations at **Bottom left**. A regular iPhone always uses these spots and doesn't show Card Position. On a narrow screen, only the top or bottom part of your choice applies.
+
+## iPhone Duo and iPad
+
+- **iPad and open iPhone Duo:** both cards show, in the corners you chose. The album art fills the screen behind them.
+- **iPhone Duo, partly open with the fold across the middle:** the album art fills the top half. The track name sits on the fold, and the controls sit below it. When the Duo is open to about a right angle or less, the art is reflected on the lower half. Tap the moon (**Sleep**) to set the sleep timer. Pick stations in **Settings**.
+- **iPhone Duo, closed:** only the player card shows, sized to fit its contents. Pick stations in **Settings**.
+- **Regular iPhone:** the album art shows in two layers: a blurred fill behind, and the whole cover at the top.
+
+CryoTunes turns to fit any direction you hold your device, including upside down.
+
+## Siri and Shortcuts
+
+You can control CryoTunes with Siri or the Shortcuts app. Siri also knows the app as "CryoTunes" and "Cryo Tunes."
+
+| Shortcut | What it does | Example phrase |
+|---|---|---|
+| Play Station | Plays a station you name | "Play a station on CryoTunes Player" |
+| Play / Pause | Plays or pauses | "Pause CryoTunes Player" |
+| Skip | Skips to the next track | "Skip on CryoTunes Player" |
+| Stop | Stops playback | "Stop CryoTunes Player" |
+| Now Playing | Tells you the song and artist | "What's playing on CryoTunes Player" |
+| Sleep Timer | Sets the timer for 30 minutes, 1 hour, 2 hours, or 4 hours | "Set a sleep timer on CryoTunes Player" |
+
+If Siri treats "play [station]" as a music search, run **Play Station** from the Shortcuts app instead.
 
 ## Troubleshooting
 
-- **Tap a station and nothing plays.** Most likely the station's catalog entry is stale (Apple Music removed it or renamed it). The auto-report alert should appear; send it and Michael will replace the station in a future update. If no alert appears, check Settings → CryoTunes Player → Apple Music is allowed, and your Apple Music subscription is active.
-- **Music stops when the screen locks.** Background Audio mode should keep music playing. If it doesn't, force-quit and relaunch.
-- **Album art doesn't update on track change.** Known race condition; usually resolves within a few seconds.
-- **Sleep timer says "1h" when nothing has been playing for hours.** Reset by tapping Off in the Sleep Timer picker.
-- **Shazam button does nothing.** Check Settings → CryoTunes Player → Microphone is granted. Apple's Shazam servers can rate-limit; try again in a few minutes.
-- **"Suggest a Station" or "Send Feedback" doesn't open Mail.** You need a mail account configured in Apple Mail. Settings → Mail → Accounts.
+- **You tap a station and nothing plays.** Apple Music may have removed or renamed that station. If the "Couldn't load this station" alert appears, tap **Send Report**. Also check, in the Settings app, that CryoTunes is allowed to use Apple Music, and that your subscription is active.
+- **A year channel says "No [year] playlist on Apple Music right now."** Apple Music has no playlist for that exact year at the moment. Pick another year.
+- **Music stops when the screen locks.** Force-quit CryoTunes and open it again.
+- **The album art or song name is a moment behind.** CryoTunes checks the current song once a second, so it can lag by about a second.
+- **The album art stays after you tap Stop.** Update to 4.0 or later. Stop clears the art in 4.0 and later.
+- **Shazam does nothing.** Check, in the Settings app, that CryoTunes is allowed to use the microphone. Then try again.
+- **Suggest a Station or Send Feedback says "Mail Not Available."** Add a mail account to the Mail app, or email [michael.fluharty@mac.com](mailto:michael.fluharty@mac.com) directly.
+- **You don't see Card Position.** It shows only on iPhone Duo and iPad.
 
 ## Privacy
 
-No ads. No tracking. CryoTunes stores nothing about you on a server. Dislikes (per-station "less like this" choices) are kept in iCloud Key-Value Store so they sync across your own devices when signed in to the same Apple ID; if iCloud is off, dislikes still work via local storage. See [fluharty.me/privacy](https://fluharty.me/privacy).
+No ads. No tracking. CryoTunes has no server of its own. It talks only to Apple Music, using your own Apple Music account, and to Shazam when you tap **Shazam**.
+
+- **Dislikes** (the songs you skipped on each station) are saved on your device and in iCloud Key-Value Storage. They sync across your devices signed in to the same Apple Account. If iCloud is off, they still work on your device.
+- **Your settings** (last station, shuffle, repeat, sleep timer choice, and card positions) stay on your device.
+- **Like** and **Skip** send a rating to Apple Music. Like also adds the song to your library and a playlist.
+- **The microphone** is used only while Shazam is listening.
+- **Location:** CryoTunes 4.0 and later doesn't show weather, so it doesn't ask for your location.
+- **Feedback emails** include the app version, device model, iOS version, free storage, and language and region setting. Broken-station reports include the app version, device model, and iOS version. You see the whole email before you send it.
+
+See [fluharty.me/privacy](https://fluharty.me/privacy).
 
 ## Send feedback
 
-Issues, requests, and station suggestions: open an issue on the [CryoTunesPlayer GitHub repo](https://github.com/fluhartyml/CryoTunesPlayer/issues), or use the in-app **Send Feedback** button which composes an email to [michael.fluharty@mac.com](mailto:michael.fluharty@mac.com).
+Report issues, ask for features, and suggest stations: open an issue on the [CryoTunesPlayer GitHub repo](https://github.com/fluhartyml/CryoTunesPlayer/issues), or tap **Send Feedback** in the app to email [michael.fluharty@mac.com](mailto:michael.fluharty@mac.com).
 
 ---
 
@@ -106,8 +199,11 @@ Issues, requests, and station suggestions: open an issue on the [CryoTunesPlayer
 |---|---|
 | App Name | CryoTunes Player |
 | App Apple ID | 6761222456 |
-| Bundle ID | `com.Tangerine.CryoTunes-Player` |
-| Category | Music |
+| Bundle ID | `com.Tangerine.CryoTunesPlayer` |
+| Category | Music (App Store) |
+| Price | Free |
+| Minimum OS | iOS 27.0 (`IPHONEOS_DEPLOYMENT_TARGET = 27.0`) |
+| Device family | iPhone, iPad, Apple Vision (`TARGETED_DEVICE_FAMILY = "1,2,7"`) |
 | App Store URL | https://apps.apple.com/us/app/cryotunes-player/id6761222456 |
 | Repository | https://github.com/fluhartyml/CryoTunesPlayer |
 | Wiki | https://github.com/fluhartyml/CryoTunesPlayer/wiki |
@@ -117,278 +213,411 @@ Issues, requests, and station suggestions: open an issue on the [CryoTunesPlayer
 | Privacy URL | https://fluharty.me/privacy |
 | Feedback contact | michael.fluharty@mac.com |
 
-**Current shipping version:** 2.5.0 build 5 — approved 2026-05-02.
+**Current shipping version:** 4.0.1 build 101 — released 2026-11-21.
+
+The shipped source is commit `e24c0bf` ("Version 4.0.1 (universal image + Shuffle fits)"). First App Store release: 2026-03-27.
 
 ## Quick reference
 
 When something breaks, check these first:
 
-1. **Wi-Fi / cellular up?** No network = MusicKit returns nothing = silent failures.
-2. **Apple Music subscription active?** No subscription = `MusicAuthorization.currentStatus` ≠ `.authorized` = no playback.
-3. **iCloud signed in?** Required for dislike sync. Local UserDefaults still works as fallback.
-4. **CryoKit package version?** Open `Package.resolved`. Should be at the latest commit on `main` of `fluhartyml/CryoKit`. Out-of-date CryoKit explains most station-catalog issues.
-5. **Xcode and iOS versions?** Currently built with Xcode 26.x targeting iOS 18.0+.
+1. **Network up?** No network means MusicKit returns nothing, and playback fails quietly.
+2. **Apple Music authorized and subscribed?** `MusicPlaybackManager.requestAuthorization()` runs before each station or library play. If `MusicAuthorization` isn't `.authorized`, nothing plays.
+3. **iCloud signed in?** Needed only for dislike sync. `UserDefaults` still works on its own.
+4. **Which device?** Layout depends on three things: a regular iPhone (`userInterfaceIdiom == .phone` and no hinge), an iPhone Duo (a hinge reported by `UIHingeInteraction`, iOS 27.1 and later), or a screen 700 pt wide or more (`CardLayout.hasQuadrants`). On iOS 27.0, a Duo has no hinge report and is treated as a regular iPhone.
+5. **Build number right?** It must equal `git rev-list --count HEAD`. If it doesn't, the post-commit hook isn't installed. Run `Scripts/install-hooks.sh`.
 
-**Most common silent-failure cause:** the user tapped one of the three known-broken catalog entries (Bossa Lounge Radio, My Personal Station, Tibetan Singing Bowls — hidden in the picker by default).
+There are no Swift Package dependencies. CryoKit was retired on 2026-06-28. Its code now lives in `Engine/`.
 
 ## Architecture
 
 ```
-┌──────────────────────────────────────────────────┐
-│  CryoTunes_PlayerApp.swift  (@main, 17 lines)    │
-│   └─> ContentView  (the player UI, 663 lines)    │
-└──────────────────────────────────────────────────┘
-           │
-   ┌───────┼─────────────────┐
-   ▼       ▼                 ▼
-┌──────┐ ┌──────┐         ┌──────┐
-│Mgrs* │ │Views │         │Helprs│
-└──────┘ └──────┘         └──────┘
-* = lives in CryoKit (shared package), not in CryoTunes target itself
+┌──────────────────────────────────────────────────────────────┐
+│  CryoTunes_PlayerApp.swift  (@main, 17 lines)                │
+│   └─> ContentView  (1,118 lines)                             │
+│        ├─ album-art layer (wallpaper / single / fold)        │
+│        ├─ cardsLayer: player card + Stations card            │
+│        │   (rectangles from CardLayout in CardPlacement)     │
+│        ├─ foldBody: Duo laptop pose                          │
+│        ├─ HingeReader (UIHingeInteraction)                   │
+│        └─ sheets: Settings, Sleep Timer, Album, Shazam       │
+│           no-match, Mail                                     │
+└──────────────────────────────────────────────────────────────┘
+          │ CryoPlayerHost.player (one shared instance)
+          ▼
+┌──────────────────────────┐     ┌──────────────────────────┐
+│ Engine/                  │     │ CryoAppIntents.swift     │
+│  MusicPlaybackManager    │◀────│  Siri / Shortcuts        │
+│  MusicStationCatalog     │     │  intents                 │
+│  WeatherManager (unused) │     └──────────────────────────┘
+└──────────────────────────┘
+          │
+          ▼
+  ApplicationMusicPlayer.shared (MusicKit)
 ```
 
-### CryoKit dependency
+### One shared player
 
-CryoTunes Player depends on the **CryoKit** Swift Package (separate repo: https://github.com/fluhartyml/CryoKit). CryoKit provides:
+`CryoPlayerHost.player` (in `CryoAppIntents.swift`) is the single `MusicPlaybackManager`. `ContentView` and every App Intent use it, so Siri and the screen control the same playback.
 
-- `MusicPlaybackManager` — the actual player state + transport
-- `MusicStationCatalog` (`MusicStationOption` enum + `searchTerm` / `stationID` / etc.)
-- `CryoWeatherManager` — WeatherKit wrapper for the LCD ticker
-- `CryoTransportControls`, `CryoStationPicker`, `CryoSleepTimerPicker` views
-- `MailComposeView` — UIKit `MFMailComposeViewController` bridge
+### Engine (formerly CryoKit)
 
-**CryoKit is data-only.** It owns the station catalog, the playback engine, the weather data, and shared transport-control views. It does not own presentation. Each app (CryoTunes Player, Tally Matrix Clock, future Cryo-family apps) is the presentation layer over the same shared data.
+Until 2026-06-28, CryoTunes depended on the **CryoKit** Swift package (https://github.com/fluhartyml/CryoKit). Commit `344b210` copied CryoKit's three sources into `CryoTunes Player/Engine/` and unlinked the package. CryoTunes now owns its engine and can edit it freely. At that time, CryoKit stayed as it was for Cryo Playlist Manager and Tally Matrix Clock.
 
-**Additions to CryoKit are safe; removals are not.** Adding new data is clean. Removing or renaming existing data may break a dependent app you weren't thinking about. Verify across every consuming app before touching it.
+- `MusicPlaybackManager` — player state, transport, shuffle and repeat, the 1-second now-playing loop, library loading, and the sleep timer.
+- `MusicStationCatalog` — `MusicStationOption` (every station, with `category`, `searchTerm`, `searchType`, `stationID`, `decade`), `StationCategory`, `BillboardDecade`, and `SleepTimerOption`.
+- `WeatherManager` — `CryoWeatherManager`. Retired in 4.0. Nothing creates it.
+
+The engine files still carry CryoKit's old header comments (the "DIAMOND RULE" and "data layer only"). Those rules applied to the shared package. They no longer bind this copy.
+
+### Layout rules
+
+- **Album art.** A regular iPhone uses `wallpaperLayer` (a blurred fill plus the whole cover at full width, top anchored). A Duo, iPad, or Mac uses `singleArtLayer` (one cover, fill, top anchored). A Duo in laptop pose uses `floodArtLayer` (top half, mirrored onto the lower half when `reflectsArt`).
+- **Cards.** `CardLayout` splits the safe area into four quadrants when the full width is 700 pt or more. Narrower, only top and bottom remain, and only the player card shows. When a quadrant is shorter than 260 pt, each card takes its whole side. Bottom right runs under the Duo's status column.
+- **Shazam and Settings buttons.** Under the status icons on a Duo with a trailing status column, left of the clock on an upright Duo, in the right-edge safe-area column on a sideways regular iPhone, and in the top trailing corner otherwise.
+
+### Persistence
+
+| Key | Store | Written by |
+|---|---|---|
+| `lastStation`, `lastNowPlayingTitle` | `UserDefaults` | `MusicPlaybackManager` |
+| `shuffleEnabled`, `repeatMode` | `UserDefaults` | `MusicPlaybackManager` |
+| `selectedSleepTimer` | `@AppStorage` | `CryoSleepTimerPicker` |
+| `cardQuadrant.player`, `cardQuadrant.stations` | `@AppStorage` | `ContentView`, `SettingsView` |
+| `stationDislikes` | iCloud KVS and `UserDefaults` | `DislikeManager` |
 
 ## Source file index
+
+Line counts are from commit `e24c0bf`.
 
 ### App target — `CryoTunes Player/`
 
 | File | Lines | Responsibility |
 |---|---|---|
 | `CryoTunes_PlayerApp.swift` | 17 | `@main` entry. Single `WindowGroup { ContentView() }`. |
-| `ContentView.swift` | 663 | The full player UI. Hosts `StationFailureMonitor` alert and mail composer. |
-| `DeveloperNotes.swift` | 189 | Legacy in-project notes (superseded by this wiki). Surfaced inside the app via "Under the Hood." |
-| `DislikeManager.swift` | 128 | Per-station song dislikes. Persists to `NSUbiquitousKeyValueStore` (iCloud KVS) AND `UserDefaults`. |
-| `FavoriteManager.swift` | 51 | Wraps Apple Music's personal song rating API (`PUT /v1/me/ratings/songs/{id}`). |
-| `FeedbackView.swift` | 217 | "Send Feedback" / "Suggest a Station" sheet. Pre-populates `MFMailComposeViewController`. |
-| `LCDTickerView.swift` | 147 | Top-of-screen LCD (time, date, temperature, conditions, location). Uses CryoKit's `CryoWeatherManager`. |
-| `PlaylistManager.swift` | 86 | Per-station thumbs-up playlists + "Shazamed Songs" playlist. Find-or-create idempotency. |
-| `SettingsView.swift` | 276 | Settings sheet. Includes `AirPlayButton` (UIKit `AVRoutePickerView` bridge). |
-| `ShazamManager.swift` | 124 | Wraps ShazamKit. Updates `matchedTitle` / `matchedArtist` / `noMatch`. |
-| `StationFailureMonitor.swift` | 151 | 3-second post-tap playback check. Four preflight gates → email-report alert. |
-| `StationGrouping.swift` | 76 | Sub-buckets Apple Radio. Defines `hiddenInPicker` set. |
+| `ContentView.swift` | 1,118 | Album-art layers, the player and Stations cards, Duo laptop-pose layout, Shazam and Settings buttons, album menu, station-failure alert, `ShazamNoMatchSheet`, `HingeReader`. |
+| `CryoAppIntents.swift` | 202 | `CryoPlayerHost`, `StationAppEntity`, six App Intents, and `CryoShortcuts` (`AppShortcutsProvider`). |
+| `DeveloperNotes.swift` | 247 | Comment-only notes: a CarPlay to-do (2026-11-13), the June 2026 3.0 work log, the roadmap, and the feedback-privacy standard. Not shown in the app. Parts are out of date. |
+| `DislikeManager.swift` | 127 | Per-station dislikes. Saves to `NSUbiquitousKeyValueStore` and `UserDefaults`. |
+| `FavoriteManager.swift` | 51 | Apple Music song ratings (`PUT /v1/me/ratings/songs/{id}`). |
+| `FeedbackView.swift` | 231 | Send Feedback sheet (Bug Report, Feature Request, Station Suggestion) and `MailComposeView`. |
+| `LCDTickerView.swift` | 151 | Retired in 4.0. Nothing shows it. Kept on purpose. |
+| `Platform.swift` | 86 | iOS and Mac versions of system info, mail, open URL, and navigation-bar modifiers. |
+| `PlaylistManager.swift` | 131 | Per-station Like playlists, "Shazamed Songs," and album playlists. Find-or-create, no duplicates. Library writes are iOS only. |
+| `SettingsView.swift` | 342 | Settings sheet: Stations, Sleep Timer, Card Position, Manage Dislikes, AirPlay, About. Includes `AirPlayButton`. |
+| `ShazamManager.swift` | 129 | ShazamKit `SHSession` fed by `AVAudioEngine`. Stops after 12 seconds. Adds matches to the library. |
+| `StationFailureMonitor.swift` | 147 | 3-second check after a station tap. Four gates, then the report alert. Builds `StationReport`. |
+| `StationGrouping.swift` | 75 | Apple Radio buckets and the `hiddenInPicker` set. |
+
+### Engine — `CryoTunes Player/Engine/`
+
+| File | Lines | Responsibility |
+|---|---|---|
+| `MusicPlaybackManager.swift` | 580 | Playback engine over `ApplicationMusicPlayer.shared`. |
+| `MusicStationCatalog.swift` | 601 | Station catalog and related enums. |
+| `WeatherManager.swift` | 67 | Retired in 4.0. Unused. |
 
 ### Views — `CryoTunes Player/Views/`
 
-| File | Responsibility |
-|---|---|
-| `AlbumDetailView.swift` | Album sheet — list tracks, play whole album. |
-| `CryoSleepTimerPicker.swift` | Sleep timer picker (Off / 30m / 1h / 2h / 4h). Resets to Off if expired. |
-| `CryoStationPicker.swift` | Station picker. Sub-sections Apple Radio. Filters `isHiddenInPicker` stations. |
-| `CryoTransportControls.swift` | Play / pause / skip / shuffle / repeat / thumbs-up / thumbs-down. |
+| File | Lines | Responsibility |
+|---|---|---|
+| `AlbumDetailView.swift` | 188 | Album sheet: Play, Add to Library, track list. |
+| `CardPlacement.swift` | 97 | `CardQuadrant` and `CardLayout`. |
+| `CryoSleepTimerPicker.swift` | 52 | Off, 30m, 1h, 2h, 4h. Resets to Off if no timer is running. |
+| `CryoStationPicker.swift` | 663 | Station list, Apple Radio buckets, decades, ASMR, My Music (with Search Apple Music and the card takeover). |
+| `CryoTransportControls.swift` | 351 | Previous, Play/Pause, Next, Stop; Shuffle, All, One; Like, Skip, Share. |
 
-### Configuration
+### Tests
+
+| File | Lines | Purpose |
+|---|---|---|
+| `CryoTunes PlayerUITests/CryoTunes_PlayerUITests.swift` | 139 | UI tests that drive the app by accessibility labels and identifiers (`playerCard`, `stationsCard`, `quad.player.br`, and so on). In the shared scheme. |
+| `CryoTunes PlayerUITests/CryoTunes_PlayerUITestsLaunchTests.swift` | 33 | Launch test. |
+| `CryoTunes PlayerTests/CryoTunes_PlayerTests.swift` | 16 | Placeholder only. |
+
+### Configuration and scripts
 
 | File | Purpose |
 |---|---|
-| `Info.plist` | Permission usage descriptions + Background Modes (audio). |
-| `CryoTunes_Player.entitlements` | iCloud Container, CloudKit, KVS, APS development. |
-| `Assets.xcassets/` | App icon (light + dark), placeholder, accent colors. |
+| `Info.plist` | `UIBackgroundModes` (`audio`) and `INAlternativeAppNames` ("CryoTunes", "Cryo Tunes"). Usage strings live in build settings. |
+| `CryoTunes Player.entitlements` | The entitlements file the target signs with. |
+| `CryoTunes_Player.entitlements` | Not referenced by any build setting. Left over. |
+| `Assets.xcassets/` | `AppIcon` (light, dark, and Mac sizes), `CryoTunesIcon` (blank-art image), `AccentColor`. |
+| `Scripts/stamp-build.sh` | Sets `CURRENT_PROJECT_VERSION` to `git rev-list --count HEAD`. |
+| `Scripts/post-commit` | Git hook that runs `stamp-build.sh` after every commit. |
+| `Scripts/install-hooks.sh` | Installs the hook once per clone and checks that it runs. |
+| `project.xcworkspace/.../Package.resolved` | Still pins CryoKit at `472736b`, but the project has no package reference. Left over. |
 
 ## Frameworks and APIs
 
 | Framework | Used for | Key calls / types |
 |---|---|---|
-| **SwiftUI** | All UI | `@State`, `@Bindable`, `@Observable`, `View`, `Sheet`, `Alert`, `AsyncImage` |
-| **MusicKit** | Stations, playback, library, ratings | `ApplicationMusicPlayer.shared`, `MusicCatalogResourceRequest<Station>`, `MusicLibrary.shared`, `MusicAuthorization.currentStatus`, `MusicDataRequest` |
-| **ShazamKit** | Song identification | `SHManagedSession` (in `ShazamManager.swift`) |
-| **WeatherKit** | LCD ticker (via CryoKit) | `WeatherService` |
-| **CoreLocation** | Weather lookup needs user location | `CLLocationManager` (in CryoKit) |
+| **SwiftUI** | All UI | `@Observable`, `@Bindable`, `@AppStorage`, `ViewThatFits`, `glassEffect`, `GeometryReader`, `ShareLink` |
+| **MusicKit** | Stations, playback, library, ratings, picker | `ApplicationMusicPlayer.shared`, `MusicCatalogResourceRequest`, `MusicCatalogSearchRequest`, `MusicLibraryRequest`, `MusicLibrary.shared`, `MusicDataRequest`, `MusicAuthorization`, `ArtworkImage`, `.musicPicker` |
+| **ShazamKit** | Song identification | `SHSession`, `SHSessionDelegate`, `SHMatchedMediaItem` |
+| **AVFoundation** | Microphone input for Shazam | `AVAudioEngine`, `AVAudioSession` (iOS only) |
 | **AVKit** | AirPlay route picker | `AVRoutePickerView` |
-| **MessageUI** | Email composer | `MFMailComposeViewController` |
-| **Network** | Reachability preflight | `NWPathMonitor`, `NWPath.Status` |
-| **Foundation** | Persistence, JSON, dates | `UserDefaults`, `NSUbiquitousKeyValueStore`, `JSONEncoder/Decoder` |
-| **UIKit** (selectively) | Bridges + system info | `UIDevice`, `UIApplication.shared.open(_:)`, `UIViewRepresentable` |
-| **CryoKit** | Shared player + catalog + weather + reusable views | See Architecture |
+| **AppIntents** | Siri and Shortcuts | `AppIntent`, `AppEntity`, `EntityQuery`, `AppEnum`, `AppShortcutsProvider` |
+| **UIKit** | Hinge, bridges, system info | `UIHingeInteraction` (iOS 27.1), `UIViewRepresentable`, `UIActivityViewController`, `UIDevice`, `UIApplication.shared.open(_:)` |
+| **MessageUI** | Email composer (iOS) | `MFMailComposeViewController` |
+| **Network** | Reachability gate | `NWPathMonitor`, `NWPath.Status` |
+| **Foundation** | Persistence, JSON | `UserDefaults`, `NSUbiquitousKeyValueStore`, `JSONEncoder` / `JSONDecoder` |
+| **AppKit** | Mac versions only | `NSWorkspace`, `NSViewRepresentable` |
+| **MediaPlayer**, **Combine** | Imported by `MusicPlaybackManager.swift` | — |
+| **WeatherKit**, **CoreLocation** | Imported only by the unused `WeatherManager.swift` | — |
 
 ### API contract notes
 
-- **Apple Music personal ratings** (`FavoriteManager.swift`): `PUT https://api.music.apple.com/v1/me/ratings/songs/{songID}`, body `{ "type": "ratings", "attributes": { "value": 1 | -1 } }`. Auth handled automatically by `MusicDataRequest`.
-- **Side effect of `value: 1`**: song added to "Favorite Songs" + station playlist.
-- **Side effect of `value: -1`**: removed from "Favorite Songs" + global "less like this" signal.
-- **MusicKit station-by-ID lookup**: `MusicCatalogResourceRequest<Station>(matching: \.id, equalTo: MusicItemID("ra.<digits>"))`. Returns nil for invalid station IDs (no thrown error).
-- **Critical limitation:** third-party apps can play Apple-curated radio (`ra.` IDs) but **not** Apple Music's relayed terrestrial broadcasts. Same `ra.` IDs that play in Apple's first-party Music app return nil here.
+- **Apple Music ratings** (`FavoriteManager.swift`): `PUT https://api.music.apple.com/v1/me/ratings/songs/{songID}`, body `{ "type": "ratings", "attributes": { "value": 1 | -1 } }`. `MusicDataRequest` handles auth. Like sends `1`. Skip sends `-1`.
+- **Personal station**: `GET https://api.music.apple.com/v1/me/stations?filter[identity]=personal`, then play by the returned ID. On a 2026-05-01 device test this returned nothing, so My Personal Station is hidden.
+- **Station by ID**: `MusicCatalogResourceRequest<Station>(matching: \.id, equalTo: MusicItemID("ra.<id>"))`. An unknown ID returns no item, not an error.
+- **Year channels**: `MusicCatalogSearchRequest` for "pop hits <year>" with `limit = 25`. The first playlist whose name holds the year as a whole number plays (`MusicPlaybackManager.names(_:in:)`). If none match, playback stops and the readout says "No <year> playlist on Apple Music right now."
+- **Search order** comes from `MusicStationOption.searchType`: `stationByID`, `stationFirst`, `stationOnly`, `playlistFirst`, or `albumFirst`, each with a fallback.
+- **Search Apple Music**: `.musicPicker(isPresented:selection:)` with a `[Song]` binding. The first picked song plays after the picker closes. Not available on macOS.
+- **Library writes** (`MusicLibrary.shared.add`, `createPlaylist`) are iOS only. On the Mac, `PlaylistManager` throws `LibraryWriteUnavailable`.
+- **Terrestrial broadcasts**: 12 terrestrial stations silently failed on a device test and were reverted (commit `7fe4983`). None are in the catalog.
 
 ## Entitlements and permissions
 
-### `Info.plist` usage descriptions
+### Info.plist keys
+
+Usage strings are `INFOPLIST_KEY_*` build settings. Xcode 27 moved them there on 2026-09-14 (commit `0e0cc93`).
 
 | Key | Value |
 |---|---|
-| `NSLocationWhenInUseUsageDescription` | "CryoTunes Player uses your location to display local weather conditions." |
 | `NSAppleMusicUsageDescription` | "CryoTunes Player needs access to Apple Music to stream stations and display album art." |
 | `NSMicrophoneUsageDescription` | "CryoTunes Player uses the microphone to identify songs with Shazam." |
-| `UIBackgroundModes` | `["audio"]` — required for music to keep playing when app is backgrounded |
+| `NSLocationWhenInUseUsageDescription` | "CryoTunes Player uses your location to display local weather conditions." Still present, but 4.0.1 never asks for location. |
+| `ITSAppUsesNonExemptEncryption` | `NO` |
+| `LSApplicationCategoryType` | `public.app-category.lifestyle` |
+| `UISupportedInterfaceOrientations` (iPhone and iPad) | Portrait, Portrait Upside Down, Landscape Left, Landscape Right |
+| `UIBackgroundModes` (Info.plist) | `audio` — keeps music playing in the background |
+| `INAlternativeAppNames` (Info.plist) | "CryoTunes" (pronunciation hint "cryo tunes"), "Cryo Tunes" |
 
-### `.entitlements`
+### `CryoTunes Player.entitlements`
 
 | Key | Why |
 |---|---|
-| `aps-environment` (development) | Push (development cert) — required for some MusicKit features |
-| `com.apple.developer.icloud-services` (CloudKit) | Future use for cross-device sync |
-| `com.apple.developer.ubiquity-kvstore-identifier` | iCloud KVS for `DislikeManager` cross-device sync |
+| `com.apple.developer.ubiquity-kvstore-identifier` | iCloud KVS for `DislikeManager` sync |
+| `com.apple.developer.icloud-container-identifiers` | Empty array |
+| `com.apple.developer.weatherkit` | Left from the retired weather ticker |
 
-### Capabilities to enable in Xcode
+The Mac build also sets App Sandbox, Hardened Runtime, network in and out, audio input, location, and read-only user-selected files through `ENABLE_*` build settings.
 
-1. **iCloud** — Key-value storage checked
-2. **Background Modes** — Audio, AirPlay, Picture in Picture
-3. **Push Notifications** — checked
+### Capabilities in Xcode
+
+1. **iCloud** — Key-value storage
+2. **Background Modes** — Audio
+3. **WeatherKit** — still enabled, no longer used
 
 ## Build, archive, and distribute
 
+### Requirements
+
+- Xcode 27 with an SDK that includes iOS 27.1. `HingeReader` uses `UIHingeInteraction`, which is new in iOS 27.1.
+- Supported platforms in the project: iOS, iOS Simulator, macOS, visionOS, visionOS Simulator.
+
 ### Local debug build
 
-1. Open `CryoTunes Player.xcodeproj` in Xcode.
-2. Wait for Swift Package resolution (CryoKit + dependencies). If "No such module 'CryoKit'", do **File → Packages → Reset Package Caches**.
-3. Pick a real iPhone or simulator destination.
-4. ⌘R to build + run.
-5. On first launch on a real device, MusicKit prompts for Apple Music access — grant it.
+1. Clone the repo and run `Scripts/install-hooks.sh` once. It installs the post-commit hook that sets the build number.
+2. Open `CryoTunes Player.xcodeproj`. There are no packages to resolve.
+3. Pick a device or simulator. To test the Duo layouts, use an iPhone Duo on iOS 27.1 or later.
+4. Press ⌘R.
+5. The first time you play something, MusicKit asks for Apple Music access. Allow it.
+6. Press ⌘U to run the UI tests.
 
-### Archive + submit
+### Version and build numbers
 
-1. Bump version + build (both monotonic past previous submission).
-2. Verify CryoKit version: File → Packages → Update to Latest Package Versions.
-3. Archive: Product → Destination = Any iOS Device (arm64) → Archive.
-4. Distribute: Window → Organizer → Distribute App → App Store Connect → Upload.
-5. Wait ~5–30 minutes for processing.
-6. In App Store Connect: select build, fill in What's New, submit for review.
+- **Version** (`MARKETING_VERSION`) is set by hand on the app target. App Store Connect needs a higher version once a version is approved and its train is closed.
+- **Build** (`CURRENT_PROJECT_VERSION`) equals `git rev-list --count HEAD`. The post-commit hook writes it after each commit, so the committed project file holds the count before that commit. Commit `e24c0bf` is commit 101 and shipped as build 101.
+- The test targets keep their own versions (`MARKETING_VERSION = 2.1`).
 
-### What's New text style
+### Archive and submit
 
-- 3 short bullets, user-facing language
-- Avoid the word "demo" (App Store rejects demo-framed apps)
-- Sign-on at top, sign-off at bottom (radio-announcer analogy)
+1. Commit, so the hook stamps the build number.
+2. Product → Destination → Any iOS Device (arm64) → Archive.
+3. Window → Organizer → Distribute App → App Store Connect → Upload.
+4. Export compliance doesn't come up, because `ITSAppUsesNonExemptEncryption = NO`.
+5. In App Store Connect, pick the build, add What's New, and submit for review.
 
 ### Common archive failures
 
 | Failure | Cause | Fix |
 |---|---|---|
-| "No such module 'CryoKit'" | Package not resolved | File → Packages → Reset Package Caches |
-| "Provisioning profile doesn't include push notifications" | Capabilities tab missing Push | Signing & Capabilities → + Capability → Push Notifications |
-| `name` capture warning | Pre-existing in `MusicPlaybackManager.swift:168` | Unrelated to current change; leave alone |
-| Archive missing iCloud entitlement | Both `.entitlements` files out of sync | Make sure both files have identical iCloud KVS entries |
+| Upload rejected: the version must be higher than the approved one | That version's train is closed | Raise `MARKETING_VERSION` (as in commits `2f1ccb7` and `29b7631`) |
+| Build number didn't go up | Hook not installed or not running | Run `Scripts/install-hooks.sh`. It checks that the hook runs. |
+| Mac build fails on UIKit or MessageUI | iOS-only code without a Mac version | Route it through `Platform.swift` or wrap it in `#if os(iOS)` |
 
 ## Symptom → recovery troubleshooting
 
 ### User taps a station, nothing plays, no error visible
 
-- **Cause:** Station's catalog entry is stale. Silent-fail is intentional UX (per design decision 2026-04-29 — see Decision Log).
-- **Diagnostics:** Search the station name in Apple Music app. If dead there too, the catalog entry is dead. The `StationFailureMonitor` should pop an alert.
-- **Recovery:** Add the station to `hiddenInPicker` in `StationGrouping.swift`. Don't remove the catalog entry from CryoKit.
+- **Cause:** The station's catalog entry is stale. Quiet failure is by design (see Decision log).
+- **Diagnostics:** Search for the station in the Music app. `StationFailureMonitor` should show its alert if all four gates pass.
+- **Recovery:** Add the station to `hiddenInPicker` in `StationGrouping.swift`, or fix its `searchTerm` or `stationID` in `Engine/MusicStationCatalog.swift`.
 
-### Album art doesn't update on track change
+### A year channel plays the wrong year
 
-- **Cause:** `playerManager.currentArtworkURL` published timing race.
-- **Recovery:** Usually a CryoKit fix. Per CryoKit consent rule, get express written consent before editing.
+- **Cause:** Before commit `7fe9cad` (2026-11-09), a year channel played Apple Music's first search hit without checking it. TestFlight 3.0.2 (76) played 2026 hits for 1996.
+- **Recovery:** Fixed. Year channels now check the year as a whole number. Check `searchPlaylist(term:year:)` if it comes back.
+
+### Album art comes back after Stop
+
+- **Cause:** `player.stop()` keeps the queue, so the now-playing loop read the old entry back in.
+- **Recovery:** Fixed in 4.0 (commits `f962cc4`, `b606a05`). `stop()` sets `stoppedByUser`. Only real playback clears it.
+
+### Album art is blank on iOS 27
+
+- **Cause:** `artwork.url()` returns a `musickit://` URL that `AsyncImage` can't load.
+- **Recovery:** Fixed 2026-07-12 (commit `77ed83d`). Render the `Artwork` with `ArtworkImage`, as `floodArt` and `albumArtView` do.
 
 ### Music stops when the screen locks
 
-- **Cause:** Background Audio mode missing from Info.plist.
-- **Recovery:** Verify `UIBackgroundModes = ["audio"]`.
+- **Cause:** Background audio missing.
+- **Recovery:** Check that `Info.plist` has `UIBackgroundModes = ["audio"]`.
 
 ### iCloud KVS dislikes don't sync across devices
 
-- **Diagnostics:** Both devices same iCloud account? iCloud Drive on? KVS identifier matches?
-- **Recovery:** Settings → Apple ID → iCloud → CryoTunes Player enabled. Local UserDefaults still works as fallback.
+- **Diagnostics:** Same Apple Account on both devices? iCloud on? KVS identifier present in the signed entitlements?
+- **Recovery:** Local `UserDefaults` still works on each device.
 
-### Sleep timer reads "1h" with nothing playing
+### Sleep timer shows a time with nothing playing
 
-- **Cause:** Old timer state persisted across launches.
-- **Recovery:** Fixed in commit `623e156`. Check `CryoSleepTimerPicker.swift` if it reappears.
+- **Cause:** An old timer choice persisted across launches.
+- **Recovery:** Fixed in commit `623e156`. `CryoSleepTimerPicker` resets to Off when `sleepTimerEnd` is nil.
 
 ### Shazam button does nothing
 
-- **Diagnostics:** Microphone permission granted? Apple's Shazam servers rate-limit batch use.
-- **Recovery:** Re-prompt for mic permission. Check `ShazamManager.swift` if chronic.
+- **Diagnostics:** Microphone permission granted?
+- **Recovery:** Ask the user to allow the microphone. Check `ShazamManager.swift` if it keeps happening.
 
-### "Suggest a Station" / "Send Feedback" doesn't open mail composer
+### "Suggest a Station" or "Send Feedback" doesn't open the mail composer
 
-- **Cause:** `MFMailComposeViewController.canSendMail()` returns false.
-- **Recovery:** User must add a mail account to Apple Mail.
+- **Cause:** `MFMailComposeViewController.canSendMail()` returns false. The app shows "Mail Not Available."
+- **Recovery:** The user adds a mail account. On the Mac, a `mailto:` link opens the default mail app instead.
 
-### App rejected for screenshots showing third-party album art
+### Card Position missing, or the Stations card doesn't show
 
-- **Cause:** Guideline 5.2.1 — third-party IP in screenshots.
-- **Recovery:** Replace screenshots with overlays/placeholders. Withdraw + resubmit fresh build.
+- **Cause:** By design. A regular iPhone has no Card Position. Screens under 700 pt wide show only the player card.
+- **Diagnostics:** On a Duo, check the OS is iOS 27.1 or later. Without a hinge report, a Duo counts as a regular iPhone.
 
 ## Decision log
 
 ### Why does silent-fail-on-station-tap exist?
 
-Original behavior (pre-2026-04-29): CryoKit set an `errorMessage` for both **cosmetic** failures (failed metadata-name search to label the station) AND real ones. False-positive banners every few minutes.
+Before 2026-04-29, CryoKit set `errorMessage` for cosmetic failures (a failed name lookup used only for a label) as well as real ones. This caused false error banners.
 
-Decision (2026-04-29 commit `06a1852`): CryoTunes Player **stops reading `errorMessage` entirely**. CryoKit's data layer keeps the field, but presentation ignores it.
+Commit `06a1852` (2026-04-29) stopped reading `errorMessage` in the app. The engine still sets it. Nothing shows it.
 
-Bona-fide signal layer added later (commit `5ec7f84`, 2026-05-01): `StationFailureMonitor` checks the actual `ApplicationMusicPlayer.shared.state.playbackStatus` 3 seconds after a tap. Four preflight gates → email-report alert. Restores user feedback on REAL catalog failures.
+Commit `5ec7f84` (2026-05-01) added a real signal: `StationFailureMonitor` reads `ApplicationMusicPlayer.shared.state.playbackStatus` 3 seconds after a tap. If music isn't playing or paused, four gates run: one alert per station per session, Apple Music authorized, network reachable, and mail available. Then the report alert shows.
 
 ### Why are some stations hidden?
 
-Three confirmed broken on real-device test 2026-05-01: **Bossa Lounge Radio** (`ra.882820073`), **My Personal Station**, **Tibetan Singing Bowls**. Catalog entries stay in CryoKit (data is canonical, never destroyed). Presentation hides them via `hiddenInPicker`.
+On a real-device test on 2026-05-01, three stations failed quietly: **Bossa Lounge Radio** (`ra.882820073`), **My Personal Station**, and **Tibetan Singing Bowls**. Their catalog entries stay. `hiddenInPicker` keeps them out of the picker. The Siri station list still includes every station except Off.
 
-### Why no terrestrial broadcasts (KROQ, KIIS-FM, etc.)?
+### Why no terrestrial broadcasts?
 
-Tried 2026-05-01 — added 12 terrestrial broadcasts to CryoKit, all silently failed. **Root cause: MusicKit limitation.** Apple Music's first-party app plays broadcast FM streams via licensed terrestrial-radio partnerships. MusicKit's third-party API doesn't expose those streams. Same-day reverted (CryoKit commit `472736b`).
+On 2026-05-01, 12 terrestrial stations were added to CryoKit. All failed quietly on a device and were reverted the same day (CryoKit `472736b`, picked up in commit `7fe4983`).
 
-### Why is Apple Radio sub-bucketed?
+### Why is Apple Radio split into buckets?
 
-Without bucketing, the 32-entry list becomes scroll fatigue. Sub-bucketing matches Apple Music's own organization. Decision lives in CryoTunes Player's `StationGrouping.swift` (presentation layer), not CryoKit (data layer) — Tally Matrix Clock chooses its own grouping.
+Apple Radio has 32 entries. One flat list is too long. Buckets (Flagship, Genre, Mood, Artist, Personal) are set in `StationGrouping.swift`. A sixth bucket, Terrestrial, was removed with the terrestrial stations.
 
 ### Why iCloud KVS, not CloudKit, for dislikes?
 
-KVS is much simpler (key-value, max 1MB total per app). Dislikes are a small set of strings keyed by station name — fits trivially. UserDefaults is kept as offline cache.
+KVS is simple key-value storage. Dislikes are a small dictionary of station names to song IDs, so they fit easily. `UserDefaults` is kept as an offline copy.
 
-### Why the welcoming opener + "— Michael" sign-off in feedback emails?
+### Why the welcoming opener and "— Michael" sign-off in emails?
 
-Per direct user request 2026-05-01: "thank you for using CryoTunes Player and helping me make it the best app it can be" — genuine, humble voice, sign-off so user knows a person reads these.
+Added in commit `26de0b0` (2026-05-01). Every feedback and report email starts with "Thank you for using CryoTunes Player and helping me make it the best app it can be," and ends with "— Michael," so users know a person reads them.
+
+### Why was CryoKit retired?
+
+Commit `344b210` (2026-06-28) copied the engine into `Engine/` and dropped the package. CryoTunes now owns and edits its engine directly. CryoKit stays frozen for Cryo Playlist Manager and Tally Matrix Clock.
+
+### Why was the widget removed?
+
+A widget extension was added with 3.0 and removed the same day (commit `28eb21e`). The template widget wasn't wanted, and MusicKit already provides the system now-playing controls.
+
+### Why is the build number the commit count?
+
+Set on 2026-09-04 (commit `33f22e6`). The count goes up by one with each commit and never goes down on a branch, so every upload is higher than the last, as App Store Connect requires. A commit hash can't work, because it isn't ordered. A git hook writes the number, because Xcode's script sandbox (`ENABLE_USER_SCRIPT_SANDBOXING = YES`) can't read `.git`.
+
+### Why were the LCD ticker and weather retired?
+
+In 4.0 (2026-11-19), the album art became the wallpaper. The LCD ticker, the weather, and the title bar were retired at the developer's request. With no weather request, the app no longer asks for location. `LCDTickerView.swift` and `WeatherManager.swift` stay in the project, unused, with REM notes. The version and build number still show in Settings → About.
+
+### Why cards in quadrants, and one rule for every pose?
+
+The open iPhone Duo was the guide. One rule covers every pose, so controls stay in the same place as the device changes shape. The user picks each card's quadrant. Picking the other card's quadrant swaps them. See `CardPlacement.swift`.
+
+### Why no Card Position on a regular iPhone?
+
+Decided 2026-11-19 (commit `d98a5b1`). A regular iPhone shows only the player card, so a position choice adds nothing. It always uses the default spots.
+
+### Why do Shuffle's icon and word shrink together?
+
+On an iPhone with larger text, "Shuffle" was cut off. The developer approved letting this label go below the usual 18 pt minimum, because the icon next to it keeps the button readable. In 4.0.1, the icon and word shrink together as one unit through `ViewThatFits`, and the icon is never dropped. REM notes in `CryoTransportControls.swift` mark this as intentional.
+
+### Why name each button for VoiceOver?
+
+Robot UI tests in 4.0 found VoiceOver reading the symbol names: Previous said "Go To End," Next said "Go To Start," and mode buttons said their name twice. Each button is now one element with one label.
+
+### Why Mac versions of iOS-only code?
+
+The project lists macOS as a supported platform, but UIKit and MessageUI don't exist there, so the Mac build failed. Commit `e51be4b` (2026-11-18) added `Platform.swift` and `#if os(iOS)` versions for mail, sharing, AirPlay, the hinge reader, Shazam audio, and library writes.
 
 ## Version history
 
-| Version | Build | Date | Notes |
-|---|---|---|---|
-| 1.0 | 1 | 2026-03-26 | Initial release. Retro UI, 80+ stations, MusicKit, LCD ticker, settings. |
-| 2.1 | — | 2026-03-31 | CryoKit shared engine. Shuffle / Repeat All / Repeat One. My Music browse. |
-| 2.2 | — | 2026-03-31 | CryoKit shared views consolidated. Submitted. |
-| 2.3 | — | 2026-04-01 | Track progress bar. Next/prev track icons. |
-| 2.4 | 2.5 | 2026-04-02 | Playlist reveal. Song counts. Play All. 18pt fonts in My Music. |
-| 2.4.6 | 3 | 2026-04-29 | Apple Music thumbs-up/down ratings. iCloud KVS for dislikes. errorOverlay binding stripped (silent-fail-by-design). |
-| 2.5.0 | 5 | 2026-05-01/02 | 19 new Apple Radio stations. Sub-bucketed picker. Hidden-station filter. Broken-station auto-report alert. Suggest a Station button. Welcoming opener + sign-off. |
+Dates are the dates of the commit that set `MARKETING_VERSION`. "Commit count" is `git rev-list --count` at that commit. From 2026-09-04 on, the shipped build number equals the commit count at the archived commit. Before that, build numbers were set by hand (for example, 2.5 was build 5).
+
+| Version | Commit | Date | Commit count | Notes |
+|---|---|---|---|---|
+| 1.0 | `500a3e0` | 2026-03-26 | 3 | Initial build: retro ice blue player UI, 80+ stations, sleep timer, AirPlay 2. LCD weather ticker and station persistence. |
+| 2.0 | `0cab3d7` | 2026-03-27 | 11 | iOS 26 minimum. My Music library, ASMR, Shazam. |
+| 2.1 | `c6175c5` | 2026-03-27 | 13 | Apple Weather attribution. CryoKit shared package wired in (2026-03-31). Shuffle and repeat buttons. |
+| 2.2 | `01ad856` | 2026-03-31 | 18 | CryoKit shared views. |
+| 2.3 | `f362b90` | 2026-04-01 | 23 | Progress bar with elapsed, remaining, and total. Next and previous track buttons. |
+| 2.4 | `9296a65` | 2026-04-04 | 26 | Playlist reveal, song counts, Play All, 18 pt fonts. Local copies of the shared views. |
+| 2.4.1 | `b6d233d` | 2026-04-06 | 28 | Dynamic personal station. Feedback view. |
+| 2.4.3 | `ce702ef` | 2026-04-07 | 32 | "Like" wording and share sheet. Per-station dislikes. In-app album view. |
+| 2.4.5 | `29a7980` | 2026-04-14 | 39 | New icons. Station playlist naming. Shazam always opens a sheet. Sleep timer reset fix. iCloud KVS for dislikes. |
+| 2.4.6 | `808ba63` | 2026-04-29 | 47 | iCloud KVS entitlement. Error banner removed. Apple Music ratings on Like and Skip. Apple Radio buckets, hidden stations, broken-station alert, Suggest a Station (2026-05-01). |
+| 2.5 | `d109984` | 2026-06-28 | 55 | Build 5. Adaptive two-column landscape layout. |
+| 3.0 | `0717079` | 2026-06-28 | 59 | Siri and Shortcuts App Intents. Search Apple Music (iOS 27 picker). CryoKit retired into `Engine/`. Widget added and removed. ArtworkImage fix (2026-07-12). Build number = commit count (2026-09-04). iOS 27 minimum (2026-09-14, commit `0e0cc93`). Approved before 2026-10-19. |
+| 3.0.1 | `2f1ccb7` | 2026-10-19 | 74 | iPhone Duo layouts for Shazam and Settings. Upside-down support. Mode-button labels fit. Approved before 2026-10-31. |
+| 3.0.2 | `29b7631` | 2026-10-31 | 76 | No non-exempt encryption. Tested in TestFlight as 3.0.2 (76). |
+| 4.0 | `ad21703` | 2026-11-19 | 96 | New look: album art fills the screen, LCD and weather retired, player and Stations cards in quadrants, Card Position, My Music takes over the Stations card, Stop clears the art, VoiceOver fixes, Mac build fixed. Regular iPhone: two-layer album art, player card fits its contents. Year channels check their year; 2026 channel added. |
+| 4.0.1 | `e24c0bf` | 2026-11-20 | 101 | **Current.** Build 101, released 2026-11-21. Regular iPhone: no Card Position. Closed Duo: player card fits its contents. Shuffle icon and word shrink together. |
 
 ## Future work
 
 ### Pending
 
-- AirPlay 2 picker — partially in via `AirPlayButton`, needs polish
-- Now Playing info on lock screen
-- Graceful error messages (no subscription, no network) — currently silent
+- **CarPlay.** A REM note at the top of `DeveloperNotes.swift` (2026-11-13) says to add a CarPlay audio app next. Not started in 4.0.1.
+- **Feedback privacy.** The standard (2026-09-18) is that feedback sends only the message and the app version. 4.0.1 still adds device model, OS, free storage, and locale.
+- **Graceful error messages** for no subscription and no network. Errors are still silent.
+- **Next version (not yet released):** 4.1.0 is in development after commit `e24c0bf`.
 
 ### Future enhancements
 
+From the roadmap in `DeveloperNotes.swift`:
+
 - Tally Matrix Clock leader/follower sync via CloudKit
 - iCloud sync for settings across devices
-- Dark/light automatic icon switching (iOS 18+)
 - Additional color themes beyond ice blue
-- Landscape mode
-- iPad support
-- Widget for home screen
 - Easter egg
-- Queue position persistence
+- Queue position persistence (resume the exact track on relaunch)
 
 ### Known issues
 
-- Pre-existing `name` capture warning in `MusicPlaybackManager.swift:168`. Predates current code; left untouched per scope discipline.
-- Bossa Lounge / My Personal / Tibetan Singing Bowls hidden in picker; flip the hidden flag if a future CryoKit update fixes them.
+- **Artists in My Music.** Tapping an artist loads that artist's songs into `librarySongs`, but no view shows them. Nothing visible happens.
+- **Undo a Skip.** Previous undoes the last Skip only while `DislikeManager.lastDislike` is set. `autoSkipIfDisliked` clears it on the next song change, so the window is very short.
+- **Siri voice.** Siri may treat "play [station]" as its own music search. The intents work reliably from the Shortcuts app.
+- **Hinge angle.** The reflection in laptop pose assumes `UIHinge.angle` is 0 when closed and π/2 at a right angle. This is not yet confirmed on a device.
+- **Leftovers.** The location usage string, the WeatherKit entitlement, `LCDTickerView.swift`, `WeatherManager.swift`, `CryoTunes_Player.entitlements`, and the CryoKit pin in `Package.resolved` remain but are unused.
+- **Stale notes.** `DeveloperNotes.swift` still shows version 1.0 in its header, the old bundle ID `com.Tangerine.CryoTunes-Player`, and 3.0 as "not yet submitted." The engine files still carry CryoKit's header rules.
+- Bossa Lounge Radio, My Personal Station, and Tibetan Singing Bowls are hidden in the picker. Remove them from `hiddenInPicker` if they start working again.
 
 ---
 
