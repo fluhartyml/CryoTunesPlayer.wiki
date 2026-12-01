@@ -10,8 +10,7 @@
   <a href="https://apps.apple.com/app/id6761222456"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store"></a>
 </p>
 
-<!-- preview gif shows an older version -->
-<p align="center"><img src="cryotunes-preview.gif" alt="CryoTunes Player Preview" width="340"></p>
+<p align="center"><img src="cryotunes-preview.gif" alt="CryoTunes Player: Updated and Better Than Ever" width="340"></p>
 
 CryoTunes Player is a modern Apple Music player made for iPhone Duo, iPhone, and iPad. Album art fills your screen, and your player and stations sit on cards in front of it. Search the entire Apple Music catalog, play your own library, or pick a curated station by mood, decade, or sound.
 
