@@ -34,12 +34,15 @@ You need an Apple Music subscription to play full songs. The app is free and nee
 - **My Music.** Browse your own playlists, albums, and artists.
 - **Stations.** Music, Apple Radio, Popular Hits (Top 100: USA and every year from 1958 to 2026), Sound Machine (nature sounds and ASMR), and Focus.
 - **Shazam.** Name the song playing around you.
-- **Sleep timer.** Stop the music after 30 minutes, 1 hour, 2 hours, or 4 hours.
+- **Sleep timer.** Stop the music at the end of this song, or after 30 minutes, 1 hour, 2 hours, or 4 hours.
 - **Smart dislike.** Skip a song and you won't hear it on that station again until you reset it.
 - **Save favorites.** Like a song to save it to your Apple Music library and to a playlist for that station.
 - **Share.** Send the song that's playing to a friend.
-- **AirPlay.** Play to your speakers and Apple TV.
-- **Siri and Shortcuts.** Play a station, pause, skip, stop, or set the sleep timer without opening the app.
+- **AirPlay.** One tap on the player card plays to your speakers and Apple TV.
+- **CarPlay.** Pick a station from tabs on your car's screen and see what's playing.
+- **Siri and Shortcuts.** Play a station, pause, skip, stop, or set or turn off the sleep timer without opening the app.
+- **Keyboard shortcuts.** Space plays or pauses, Command-Left and Command-Right go back or forward, Command-Comma opens Settings.
+- **Larger Text.** The text grows with your device's text size setting.
 - **VoiceOver.** Every control has a spoken name.
 
 ## How to use CryoTunes
@@ -96,7 +99,7 @@ Tap **My Music** at the bottom of the station list. On the Stations card, My Mus
 
 ### Sleep timer
 
-Tap **30m**, **1h**, **2h**, or **4h** on the player card. The button you pick stays lit. When the time runs out, the music stops and the timer goes back to **Off**. Tap **Off** to cancel the timer.
+Tap **Song**, **30m**, **1h**, **2h**, or **4h** on the player card. **Song** stops the music when the song playing now ends. The button you pick stays lit. When the time runs out, the music stops and the timer goes back to **Off**. Tap **Off** to cancel the timer.
 
 You can also set it in **Settings** → **Sleep Timer**.
 
@@ -116,13 +119,17 @@ Touch and hold the album art to see more options:
 
 ### AirPlay
 
-Open **Settings** → **AirPlay** and tap the AirPlay button. Pick a speaker or TV.
+Tap the AirPlay button on the player card. Pick a speaker or TV.
+
+### CarPlay
+
+Connect your iPhone to CarPlay and open CryoTunes on the car's screen. Pick a station from the tabs, and the Now Playing screen shows what's playing.
 
 ### Feedback and station reports
 
 Open **Settings** → **About**. Tap **Suggest a Station** or **Send Feedback**. Pick **Bug Report**, **Feature Request**, or **Station Suggestion**, write your message, and tap **Send**. Mail opens with your message ready to go.
 
-If you tap a station and it isn't playing 3 seconds later, you may see "Couldn't load this station." Tap **Send Report** to email a report, or **Not Now** to skip it. The alert shows only when you're online, Apple Music access is allowed, Mail has an account, and you haven't already reported that station since you opened the app.
+If you tap a station and it isn't playing 3 seconds later, you may see "This station isn't available right now." Tap **Tell the Developer** to email a short note, or **Not Now** to skip it. If Mail has no account, your own mail app opens instead. The alert shows only when you're online, Apple Music access is allowed, and you haven't already reported that station since you opened the app.
 
 ## Card position
 
@@ -156,13 +163,13 @@ You can control CryoTunes with Siri or the Shortcuts app. Siri also knows the ap
 | Skip | Skips to the next track | "Skip on CryoTunes Player" |
 | Stop | Stops playback | "Stop CryoTunes Player" |
 | Now Playing | Tells you the song and artist | "What's playing on CryoTunes Player" |
-| Sleep Timer | Sets the timer for 30 minutes, 1 hour, 2 hours, or 4 hours | "Set a sleep timer on CryoTunes Player" |
+| Sleep Timer | Sets the timer for the end of this song, 30 minutes, 1 hour, 2 hours, or 4 hours, or turns it off | "Set a sleep timer on CryoTunes Player" |
 
 If Siri treats "play [station]" as a music search, run **Play Station** from the Shortcuts app instead.
 
 ## Troubleshooting
 
-- **You tap a station and nothing plays.** Apple Music may have removed or renamed that station. If the "Couldn't load this station" alert appears, tap **Send Report**. Also check, in the Settings app, that CryoTunes is allowed to use Apple Music, and that your subscription is active.
+- **You tap a station and nothing plays.** Apple Music may have removed or renamed that station. If the "This station isn't available right now" alert appears, tap **Tell the Developer**. Also check, in the Settings app, that CryoTunes is allowed to use Apple Music, and that your subscription is active.
 - **A year channel says "No [year] playlist on Apple Music right now."** Apple Music has no playlist for that exact year at the moment. Pick another year.
 - **Music stops when the screen locks.** Force-quit CryoTunes and open it again.
 - **The album art or song name is a moment behind.** CryoTunes checks the current song once a second, so it can lag by about a second.
@@ -179,8 +186,8 @@ No ads. No tracking. CryoTunes has no server of its own. It talks only to Apple 
 - **Your settings** (last station, shuffle, repeat, sleep timer choice, and card positions) stay on your device.
 - **Like** and **Skip** send a rating to Apple Music. Like also adds the song to your library and a playlist.
 - **The microphone** is used only while Shazam is listening.
-- **Location:** CryoTunes 4.0 and later doesn't show weather, so it doesn't ask for your location.
-- **Feedback emails** include the app version, device model, iOS version, free storage, and language and region setting. Broken-station reports include the app version, device model, and iOS version. You see the whole email before you send it.
+- **Location:** CryoTunes doesn't ask for your location. Since 4.1 it doesn't even list the permission.
+- **Feedback emails** include only your message and the app version. Station reports include the station name and the app version. You see the whole email before you send it.
 
 See [fluharty.me/privacy](https://fluharty.me/privacy).
 
@@ -212,9 +219,9 @@ Report issues, ask for features, and suggest stations: open an issue on the [Cry
 | Privacy URL | https://fluharty.me/privacy |
 | Feedback contact | michael.fluharty@mac.com |
 
-**Current shipping version:** 4.0.1 build 101 — released 2026-11-21.
+**Current shipping version:** 4.1 build 131 — released 2026-12-02.
 
-The shipped source is commit `e24c0bf` ("Version 4.0.1 (universal image + Shuffle fits)"). First App Store release: 2026-03-27.
+The shipped source is commit `b03a577` (commit count 130). It was uploaded as build 131 because the upload renumbered it, so the next upload must be above 131. First App Store release: 2026-03-27.
 
 ## Quick reference
 
@@ -386,22 +393,22 @@ Usage strings are `INFOPLIST_KEY_*` build settings. Xcode 27 moved them there on
 |---|---|
 | `NSAppleMusicUsageDescription` | "CryoTunes Player needs access to Apple Music to stream stations and display album art." |
 | `NSMicrophoneUsageDescription` | "CryoTunes Player uses the microphone to identify songs with Shazam." |
-| `NSLocationWhenInUseUsageDescription` | "CryoTunes Player uses your location to display local weather conditions." Still present, but 4.0.1 never asks for location. |
 | `ITSAppUsesNonExemptEncryption` | `NO` |
-| `LSApplicationCategoryType` | `public.app-category.lifestyle` |
+| `LSApplicationCategoryType` | `public.app-category.music` (since 4.1) |
 | `UISupportedInterfaceOrientations` (iPhone and iPad) | Portrait, Portrait Upside Down, Landscape Left, Landscape Right |
 | `UIBackgroundModes` (Info.plist) | `audio` — keeps music playing in the background |
 | `INAlternativeAppNames` (Info.plist) | "CryoTunes" (pronunciation hint "cryo tunes"), "Cryo Tunes" |
+| `UIApplicationSceneManifest` (Info.plist) | One CarPlay scene: `CPTemplateApplicationScene`, delegate `CarPlaySceneDelegate` (since 4.1) |
 
 ### `CryoTunes Player.entitlements`
 
 | Key | Why |
 |---|---|
-| `com.apple.developer.ubiquity-kvstore-identifier` | iCloud KVS for `DislikeManager` sync |
-| `com.apple.developer.icloud-container-identifiers` | Empty array |
-| `com.apple.developer.weatherkit` | Left from the retired weather ticker |
+| `com.apple.developer.ubiquity-kvstore-identifier` | iCloud KVS for `DislikeManager` sync. Since 4.1 this is the only key; the empty iCloud container and WeatherKit keys are gone. |
 
-The Mac build also sets App Sandbox, Hardened Runtime, network in and out, audio input, location, and read-only user-selected files through `ENABLE_*` build settings.
+`CryoTunes Player-iOS.entitlements` (iPhone and iPad builds, since 4.1) adds `com.apple.developer.carplay-audio` for CarPlay.
+
+The Mac build also sets App Sandbox, Hardened Runtime, outgoing network, audio input, and read-only user-selected files through `ENABLE_*` build settings. Since 4.1 there is no incoming network and no location.
 
 ### Capabilities in Xcode
 
@@ -587,16 +594,15 @@ Dates are the dates of the commit that set `MARKETING_VERSION`. "Commit count" i
 | 3.0.1 | `2f1ccb7` | 2026-10-19 | 74 | iPhone Duo layouts for Shazam and Settings. Upside-down support. Mode-button labels fit. Approved before 2026-10-31. |
 | 3.0.2 | `29b7631` | 2026-10-31 | 76 | No non-exempt encryption. Tested in TestFlight as 3.0.2 (76). |
 | 4.0 | `ad21703` | 2026-11-19 | 96 | New look: album art fills the screen, LCD and weather retired, player and Stations cards in quadrants, Card Position, My Music takes over the Stations card, Stop clears the art, VoiceOver fixes, Mac build fixed. Regular iPhone: two-layer album art, player card fits its contents. Year channels check their year; 2026 channel added. |
-| 4.0.1 | `e24c0bf` | 2026-11-20 | 101 | **Current.** Build 101, released 2026-11-21. Regular iPhone: no Card Position. Closed Duo: player card fits its contents. Shuffle icon and word shrink together. |
+| 4.0.1 | `e24c0bf` | 2026-11-20 | 101 | Build 101, released 2026-11-21. Regular iPhone: no Card Position. Closed Duo: player card fits its contents. Shuffle icon and word shrink together. |
+| 4.1 | `cd80321` → shipped `b03a577` | 2026-11-24 | 130 | **Current.** Build 131 (renumbered at upload), released 2026-12-02. CarPlay (station tabs + Now Playing). AirPlay on the player card. Sleep timer: end of this song, and Siri can turn it off. Keyboard shortcuts. Larger Text. Vision Pro builds. Errors show on the player card. Feedback sends only message + version; station reports offer Tell the Developer. No location permission. Privacy manifest; category Music. Many playback, dislike, Shazam and iCloud fixes (review 001–053). |
 
 ## Future work
 
 ### Pending
 
-- **CarPlay.** A REM note at the top of `DeveloperNotes.swift` (2026-11-13) says to add a CarPlay audio app next. Not started in 4.0.1.
-- **Feedback privacy.** The standard (2026-09-18) is that feedback sends only the message and the app version. 4.0.1 still adds device model, OS, free storage, and locale.
-- **Graceful error messages** for no subscription and no network. Errors are still silent.
-- **Next version (not yet released):** 4.1.0 is in development after commit `e24c0bf`.
+- **Graceful error messages** for no subscription and no network. Since 4.1, playback errors show on the player card, but there is no specific message for either case yet.
+- **Next version:** nothing in development after 4.1. The next upload needs a build number above 131.
 
 ### Future enhancements
 
